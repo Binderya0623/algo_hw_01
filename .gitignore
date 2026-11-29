@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# downloaded third-party datasets and derived caches (re-create with 1/scripts/fetch_data.py)
+1/data/raw/
+1/data/cache/
+# build products
+2/build/

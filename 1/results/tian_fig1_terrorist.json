@@ -1,0 +1,40 @@
+{
+ "nodes": 62,
+ "links": 152,
+ "n_ap_per_step": [
+  5,
+  4,
+  5,
+  2,
+  0
+ ],
+ "n_ap_in_gcc_per_step": [
+  5,
+  4,
+  1,
+  0,
+  0
+ ],
+ "gcc_per_step": [
+  62,
+  47,
+  28,
+  26,
+  26
+ ],
+ "steps_total": 4,
+ "layers_of_giant_component": 3,
+ "rgb_size": 26,
+ "hijackers": 19,
+ "hijackers_in_rgb": 16,
+ "fisher_two_tailed_p": 1.1337624844721076e-05,
+ "aps_step0": [
+  "Essid_Sami_Ben_Khemais",
+  "Mohamed_Atta",
+  "Djamal_Beghal",
+  "Mamoun_Darkazanli",
+  "Nawaf_Alhazmi"
+ ],
+ "apta_rgb_size": 26,
+ "gapr_apta_jaccard": 1.0
+}
