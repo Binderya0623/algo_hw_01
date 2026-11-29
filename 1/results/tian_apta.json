@@ -1,0 +1,122 @@
+{
+ "Erd\u0151s\u2013R\u00e9nyi, c = 2.5": {
+  "apta_stops_at_q": 0.20249375,
+  "rgb_gapr": 0.0,
+  "rgb_apta": 0.0,
+  "jaccard_gapr_apta": null,
+  "apta_better_up_to_q": 0.4,
+  "gcc_at_q0p05": {
+   "apta": 0.685084375,
+   "degree": 0.7744093750000002
+  },
+  "gcc_at_q0p10": {
+   "apta": 0.510571875,
+   "degree": 0.5815687500000001
+  }
+ },
+ "Erd\u0151s\u2013R\u00e9nyi, c = 4": {
+  "apta_stops_at_q": 0.10834374999999999,
+  "rgb_gapr": 0.749425,
+  "rgb_apta": 0.7467531249999999,
+  "jaccard_gapr_apta": 0.9939346634242444,
+  "apta_better_up_to_q": 0.16,
+  "gcc_at_q0p05": {
+   "apta": 0.867378125,
+   "degree": 0.9176562500000001
+  },
+  "gcc_at_q0p10": {
+   "apta": 0.7639312499999998,
+   "degree": 0.8493781250000001
+  }
+ },
+ "Scale-free \u03bb = 3, c = 4": {
+  "apta_stops_at_q": 0.26202499999999995,
+  "rgb_gapr": 0.0,
+  "rgb_apta": 0.0,
+  "jaccard_gapr_apta": null,
+  "apta_better_up_to_q": 0.4,
+  "gcc_at_q0p05": {
+   "apta": 0.75896875,
+   "degree": 0.8133031250000001
+  },
+  "gcc_at_q0p10": {
+   "apta": 0.626290625,
+   "degree": 0.68449375
+  }
+ },
+ "Scale-free \u03bb = 3, c = 7": {
+  "apta_stops_at_q": 0.06500312500000001,
+  "rgb_gapr": 0.855375,
+  "rgb_apta": 0.854809375,
+  "jaccard_gapr_apta": 0.9989572535577818,
+  "apta_better_up_to_q": 0.1,
+  "gcc_at_q0p05": {
+   "apta": 0.885203125,
+   "degree": 0.923190625
+  },
+  "gcc_at_q0p10": {
+   "apta": 0.8548093750000001,
+   "degree": 0.8554
+  }
+ },
+ "PG-WestState": {
+  "apta_stops_at_q": 0.061930783242258654,
+  "rgb_gapr": 0.004250151791135397,
+  "rgb_apta": 0.0,
+  "jaccard_gapr_apta": 0.0,
+  "apta_better_up_to_q": 0.4,
+  "gcc_at_q0p05": {
+   "apta": 0.0985225662821291,
+   "degree": 0.5290730621331713
+  },
+  "gcc_at_q0p10": {
+   "apta": 0.00020238818053025704,
+   "degree": 0.07124063954665047
+  }
+ },
+ "openflights": {
+  "apta_stops_at_q": 0.13939016801493467,
+  "rgb_gapr": 0.005600497822028625,
+  "rgb_apta": 0.037958929682638455,
+  "jaccard_gapr_apta": 0.13821138211382114,
+  "apta_better_up_to_q": 0.15,
+  "gcc_at_q0p05": {
+   "apta": 0.4858431860609832,
+   "degree": 0.7338207840696951
+  },
+  "gcc_at_q0p10": {
+   "apta": 0.22551337896701926,
+   "degree": 0.27871810827629123
+  }
+ },
+ "as20000102": {
+  "apta_stops_at_q": 0.028730305838739572,
+  "rgb_gapr": 0.0004633920296570899,
+  "rgb_apta": 0.0,
+  "jaccard_gapr_apta": 0.0,
+  "apta_better_up_to_q": 0.162,
+  "gcc_at_q0p05": {
+   "apta": 0.00015446400988569664,
+   "degree": 0.0027803521779425394
+  },
+  "gcc_at_q0p10": {
+   "apta": 0.00015446400988569664,
+   "degree": 0.0006178560395427865
+  }
+ },
+ "p2p-Gnutella08": {
+  "apta_stops_at_q": 0.2815426122837645,
+  "rgb_gapr": 0.0,
+  "rgb_apta": 0.0,
+  "jaccard_gapr_apta": null,
+  "apta_better_up_to_q": 0.328,
+  "gcc_at_q0p05": {
+   "apta": 0.7919139819076337,
+   "degree": 0.8823758133629582
+  },
+  "gcc_at_q0p10": {
+   "apta": 0.6333439136644976,
+   "degree": 0.7642120298365339
+  }
+ }
+}
